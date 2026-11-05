@@ -1,1 +1,1 @@
-Welcome to the wave-this wiki!
+Welcome to the Triad Paradox wiki
